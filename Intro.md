@@ -1,5 +1,5 @@
 Do you ever think that someone could predict when and where there could be a car accident, and if the people involved would get hurt or won't? With data science, we can! And that's what we'll be doing in this project.
-It's just a little of common sense to think of the **reasons that could cause a car accident:the road conditions, the weather, the signaling, the stupidity of the driver**. But **do these factors really influence the chances of having a car accident? or are they just related with the severity of the accident itself?**
+It's just a little of common sense to think of the **reasons that could cause a car accident: the road conditions, the weather, the signaling, the stupidity of the driver**. But **do these factors really influence the chances of having a car accident? or are they just related with the severity of the accident itself?**
 For this project, we'll be using the **Seattle's report of collisions from 2004 till today**. We'll focus just in a some info of this dataset: 
 * **Collision address type**: was it on an intersection? on an alley? or just on a block?	
 * **Location**: it's very important for this project, to know if the accident was on a bridge, a tunnel, an avenue, etc.
