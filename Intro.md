@@ -12,5 +12,5 @@ For this project, we'll be using the **Seattle's report of collisions from 2004 
 * **Light conditions**: Does it has anything to do if there it happens on a bright day or on a dark night?
 In the opposite of what we'll think at a first sight, We won't use the cases where there was speeding, because the obvious influence of this characteristic on the probabilities of having an accident.
 
-We'll find the responses for this question on the next steps and we'll making a evaluation of it with **shiny colors and nice graphs** at the end. Thanks for reading!
+We'll find the responses for this question on the next steps and we'll making an evaluation of it with **shiny colors and nice graphs** at the end. Thanks for reading!
 ![](https://pbs.twimg.com/media/ETNUpMDUMAAMw6I.jpg)
